@@ -1,0 +1,10 @@
+# Secrets et inventaires réels
+.env
+inventory.json
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
